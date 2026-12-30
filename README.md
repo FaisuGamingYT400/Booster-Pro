@@ -1,50 +1,96 @@
-<p align="center">
-  <img src="mybooster.jpg" alt="My Booster" width="100%">
-</p>
+# My Booster v16.0 Pro
+
+**Game booster and FPS meter for Android, by Faisu.** Works with or without root. Shizuku is optional.
+
+[**⬇ Download latest APK**](https://github.com/FaisuGamingYT400/Booster-Pro/releases/latest) · [YouTube](https://youtube.com/@faisugaming69?sub_confirmation=1)
+
+## Screenshots
 
 <p align="center">
-  <b>A lightweight game booster for Android, with Shizuku support for non-rooted phones.</b>
+  <img src="screenshot1.jpg" width="240" alt="My Booster screenshot 1">
+  <img src="screenshot2.jpg" width="240" alt="My Booster screenshot 2">
+  <img src="screenshot3.jpg" width="240" alt="My Booster screenshot 3">
 </p>
 
-<p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Download-APK-2ea44f?style=for-the-badge" alt="Download APK"></a>
-  <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
-  <img src="https://img.shields.io/badge/Shizuku-Supported-blue?style=for-the-badge" alt="Shizuku">
-  <a href="https://youtube.com/@faisugaming69"><img src="https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube" alt="YouTube"></a>
-</p>
+## Connection methods
 
----
+Choose one inside the app.
 
-## ✨ Features
+### 1. Wireless Debugging (recommended, no root, Android 11+)
 
-| Feature | Description |
-|---|---|
-| 🎮 Game overlay | Floating tools while you play |
-| 📊 FPS meter | FPS, temperature, RAM and ping, with adjustable size and opacity |
-| ⚙️ Graphics presets | 100%, 85%, 75% and 65% resolution, plus game colour modes |
-| 🔕 Do Not Disturb | Turns on only with your permission |
-| 🤖 Auto Game Mode | Detects your selected games automatically |
-| 📈 Game Report | Session time, FPS and temperature summary |
-| 🧹 Smart Clean | Frees RAM and clears idle cache |
-| 🔓 Shizuku support | Works on non-rooted phones |
+1. Turn on Developer options: tap **Build number** 7 times.
+2. Connect to Wi-Fi.
+3. In My Booster, tap **Start pairing**.
+4. Open **Wireless debugging** → **Pair device with pairing code**.
+5. Type the code into the My Booster notification.
 
-## 📥 Installation
+Pairing is needed only once.
 
-1. Download the APK from [**Releases**](../../releases/latest).
-2. Install it and allow the requested permissions.
-3. Start [Shizuku](https://shizuku.rikka.app/) and give My Booster access.
-4. Add your game and tap **Play**.
+### 2. Shizuku (no root)
 
-## ❓ FAQ
+1. Install [Shizuku](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api).
+2. Open it and tap **Start**.
+3. In **Authorized apps**, turn on **My Booster**.
 
-**Do I need root?**  
-No. Shizuku is enough for supported features. Some features work better with root.
+On Android 10 or older, Shizuku must be started from a computer after each restart.
 
-**Will it increase FPS on every phone?**  
-No. Results depend on your device, Android version and game.
+### 3. Root
 
-## 💬 Feedback
+Select **Root** and allow the superuser prompt.
 
-Found a bug or have an idea? Open an [Issue](../../issues).
+## Features
 
-<p align="center">⭐ Star this repo if you like the app!</p>
+**Games**
+
+- Auto Game Mode for your selected games
+- Add any game by search, with separate settings per game
+- One-tap **Start PUBG**: apply profile, boost and launch
+
+**Performance and thermal**
+
+- Cool, Balanced and Peak CPU modes (Peak is root only)
+- Auto Cool, heat warning and heat dimming
+- Pre-launch clean, Auto RAM Clean (at 88% RAM) and ART game optimisation
+
+**Display**
+
+- Resolution scaling: game only or full screen
+- Target FPS (Android 12+) and screen refresh rate
+- Game colours: Default, Natural, Vivid, Extra Vivid (root only)
+
+**FPS Meter Studio**
+
+- FPS, temperature, RAM and ping
+- Styles, colours, size and opacity controls
+- Draggable overlay
+
+**In-game tools**
+
+- Sidebar with quick controls, screenshot and screen recorder
+- Floating window for apps (Android 10+)
+- Do Not Disturb
+
+**Extras**
+
+- GTA Audio Fix for recordings (root only)
+- Lite UI mode, app themes and button sounds
+- RAM Clean home screen widget
+- Update check, in-app download and feedback
+
+## Requirements
+
+- Android 8.0 or newer
+- Wireless Debugging, Shizuku or root access
+- Overlay permission for the FPS meter
+
+Some features depend on your Android version, phone and game.
+
+## Install
+
+1. Download the APK from [Releases](https://github.com/FaisuGamingYT400/Booster-Pro/releases/latest).
+2. Allow installation from unknown sources.
+3. Install, open and choose a connection method.
+
+## Feedback
+
+Use **Settings → Report a bug or suggest an improvement**.
