@@ -1,4 +1,4 @@
-# My Booster v16.0 Pro
+# My Booster Pro
 
 **Game booster and FPS meter for Android, by Faisu.** Works with or without root. Shizuku is optional.
 
