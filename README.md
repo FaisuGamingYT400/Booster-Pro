@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="My Booster" width="100%">
+  <img src="mybooster.jpg" alt="My Booster" width="100%">
 </p>
 
 <p align="center">
@@ -20,9 +20,12 @@
 | Feature | Description |
 |---|---|
 | 🎮 Game overlay | Floating tools while you play |
-| 📊 FPS meter | Adjustable size and text opacity |
-| ⚙️ Graphics presets | Options for low-end and mid-range phones |
+| 📊 FPS meter | FPS, temperature, RAM and ping, with adjustable size and opacity |
+| ⚙️ Graphics presets | 100%, 85%, 75% and 65% resolution, plus game colour modes |
 | 🔕 Do Not Disturb | Turns on only with your permission |
+| 🤖 Auto Game Mode | Detects your selected games automatically |
+| 📈 Game Report | Session time, FPS and temperature summary |
+| 🧹 Smart Clean | Frees RAM and clears idle cache |
 | 🔓 Shizuku support | Works on non-rooted phones |
 
 ## 📥 Installation
